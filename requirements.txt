@@ -1,0 +1,9 @@
+httpx
+pandas
+openpyxl
+selectolax
+tqdm
+trafilatura
+spacy
+googlenewsdecoder
+ipython
